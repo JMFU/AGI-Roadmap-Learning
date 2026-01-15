@@ -24,14 +24,15 @@ Ejemplo en IA: Una imagen en color es un tensor de rango 3 (Ancho x Alto x 3 can
 🛠️ Implementación en Código (PyTorch)
 Así es como declaramos la "unidad de pensamiento" de nuestra futura AGI:
 
-Python
+# Creando un tensor de rango 2 (Matriz) en Python
 
 import torch
 
-# Creando un tensor de rango 2 (Matriz)
 tensor_ejemplo = torch.tensor([[1.0, 2.0], [3.0, 4.0]])
 
 print(f"Forma del tensor (Shape): {tensor_ejemplo.shape}")
 print(f"Tipo de dato: {tensor_ejemplo.dtype}")
-💡 Reflexión Técnica
+
+# 💡 Reflexión Técnica
+
 La AGI requiere que los tensores no solo almacenen datos estáticos, sino que tambien representen conceptos abstractos. El reto de la Inteligencia General es cómo estos tensores pueden auto-organizarse para formar razonamiento lógico y no solo reconocimiento de patrones.
